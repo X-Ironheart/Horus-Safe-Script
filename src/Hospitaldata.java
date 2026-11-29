@@ -75,8 +75,8 @@ public static void save_drugs_file(){
         writer.println("DrugName;TargetDisease;Contraindications;Price");
         for(int i= 0; i< drugs_count; i++){
             writer.println(drug_name[i] + ";" + tdisease[i] + ";" + cont[i] + ";" + drug_price[i]);
-            writer.close();
         }
+        writer.close();
     } catch (IOException e) {
         System.out.print("Error while sving drug file [Check your format]"+ DRUGS_FILE);
     }
@@ -128,8 +128,8 @@ public static void load_patientlogs_file() {
     }
 }
 
-public static void save_patientlogs(String name, int age, String disease, String chronic, String drug, double bill) {
-{        String record = name + ";" + age + ";" + disease + ";" + chronic + ";" + drug + ";" + bill;
+public static void save_patientlogs(String name, int age, int gender, String disease, String chronic, String drug, double bill) {
+{        String record = name + ";" + age + ";" + gender + ";" + disease + ";" + chronic + ";" + drug + ";" + bill;
         if (patients_count < pmax) {
             patientName[patients_count] = record;
             patients_count++;
