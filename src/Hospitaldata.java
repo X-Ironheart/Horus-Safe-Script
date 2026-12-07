@@ -32,7 +32,9 @@ public static double [] patientBill;
 
 public static void load_drugs_file() {
 
-    File drugs_file = new File(DRUGS_FILE);
+    drugs_count = 0;
+    dmax = 0;
+    File drugs_file = resolveFile(DRUGS_FILE);
     try {
         try(Scanner fileScanner = new Scanner(drugs_file)) {
             while (fileScanner.hasNextLine()) {
@@ -71,7 +73,7 @@ public static void load_drugs_file() {
 
 public static void save_drugs_file(){
     try {
-        PrintWriter writer = new PrintWriter(new FileWriter(DRUGS_FILE,false));    
+        PrintWriter writer = new PrintWriter(new FileWriter(resolveFile(DRUGS_FILE), false));
         writer.println("DrugName;TargetDisease;Contraindications;Price");
         for(int i= 0; i< drugs_count; i++){
             writer.println(drug_name[i] + ";" + tdisease[i] + ";" + cont[i] + ";" + drug_price[i]);
@@ -84,7 +86,9 @@ public static void save_drugs_file(){
 
 //ده هيبقا زي الميثود اللي فوق بس بكرا بقا ولا حاجه <<
 public static void load_patientlogs_file() {
-    File patient_file = new File(PATIENTS_FILE);
+    patients_count = 0;
+    pmax = 0;
+    File patient_file = resolveFile(PATIENTS_FILE);
 
     try {
         try(Scanner fileScanner = new Scanner(patient_file)) {
@@ -128,30 +132,114 @@ public static void load_patientlogs_file() {
     }
 }
 
-public static void save_patientlogs(String name, int age, int gender, String disease, String chronic, String drug, double bill) {
-{        String record = name + ";" + age + ";" + gender + ";" + disease + ";" + chronic + ";" + drug + ";" + bill;
-        if (patients_count < pmax) {
-            patientName[patients_count] = record;
-            patients_count++;
-        }
+public static boolean save_patientlogs(String name, int age, String gender, String disease, String chronic, String drug, double bill) {
+    String safeName = clean(name);
+    String safeGender = clean(gender);
+    String safeDisease = clean(disease);
+    String safeChronic = clean(chronic);
+    String safeDrug = clean(drug);
 
-        // 2. نضيفه في الملف على الهارد ديسك
-        try {
-            File file = new File(PATIENTS_FILE);
-            boolean isNewFile = !file.exists() || file.length() == 0;
+    String record = String.join(";", safeName, String.valueOf(age), safeGender,
+            safeDisease, safeChronic, safeDrug, String.valueOf(bill));
 
-            PrintWriter writer = new PrintWriter(new FileWriter(file, true));
+    // 1. نضيفه في الملف على الهارد ديسك
+    try {
+        File file = resolveFile(PATIENTS_FILE);
+        boolean isNewFile = !file.exists() || file.length() == 0;
 
+        try (PrintWriter writer = new PrintWriter(new FileWriter(file, true))) {
             if (isNewFile) {
-                writer.println("PatientName;Age;ActiveDisease;ChronicConditions;PrescribedDrug;TotalBill");
+                writer.println("PatientName;Age;Gender;Disease;chronic;drug;bill");
             }
-
             writer.println(record);
-            writer.close();
-
-        } catch (IOException e) {
-            System.out.println("Error saving patient log: " + e.getMessage());
         }
+    } catch (IOException e) {
+        System.out.println("Error saving patient log: " + e.getMessage());
+        return false;
     }
+
+    // 2. نحدث المصفوفات في الذاكرة
+    ensurePatientCapacity(patients_count + 1);
+    patientName[patients_count] = safeName;
+    patientAge[patients_count] = String.valueOf(age);
+    patientGender[patients_count] = safeGender;
+    patientDisease[patients_count] = safeDisease;
+    patientChronic[patients_count] = safeChronic;
+    patientDrug[patients_count] = safeDrug;
+    patientBill[patients_count] = bill;
+    patients_count++;
+    pmax = patientName.length;
+    return true;
+}
+
+public static void add_drug(String name, String targetDisease, String contraindications, double price) {
+    ensureDrugCapacity(drugs_count + 1);
+    drug_name[drugs_count] = clean(name);
+    tdisease[drugs_count] = clean(targetDisease);
+    cont[drugs_count] = clean(contraindications);
+    drug_price[drugs_count] = price;
+    drugs_count++;
+    dmax = drug_name.length;
+}
+
+private static void ensureDrugCapacity(int needed) {
+    if (drug_name != null && drug_name.length >= needed) {
+        return;
+    }
+    int current = drug_name == null ? 0 : drug_name.length;
+    int newCapacity = Math.max(needed, Math.max(4, current * 2));
+    drug_name = java.util.Arrays.copyOf(drug_name == null ? new String[0] : drug_name, newCapacity);
+    tdisease = java.util.Arrays.copyOf(tdisease == null ? new String[0] : tdisease, newCapacity);
+    cont = java.util.Arrays.copyOf(cont == null ? new String[0] : cont, newCapacity);
+    drug_price = java.util.Arrays.copyOf(drug_price == null ? new double[0] : drug_price, newCapacity);
+    dmax = newCapacity;
+}
+
+private static void ensurePatientCapacity(int needed) {
+    if (patientName != null && patientName.length >= needed) {
+        return;
+    }
+    int current = patientName == null ? 0 : patientName.length;
+    int newCapacity = Math.max(needed, Math.max(4, current * 2));
+    patientName = java.util.Arrays.copyOf(patientName == null ? new String[0] : patientName, newCapacity);
+    patientAge = java.util.Arrays.copyOf(patientAge == null ? new String[0] : patientAge, newCapacity);
+    patientGender = java.util.Arrays.copyOf(patientGender == null ? new String[0] : patientGender, newCapacity);
+    patientDisease = java.util.Arrays.copyOf(patientDisease == null ? new String[0] : patientDisease, newCapacity);
+    patientChronic = java.util.Arrays.copyOf(patientChronic == null ? new String[0] : patientChronic, newCapacity);
+    patientDrug = java.util.Arrays.copyOf(patientDrug == null ? new String[0] : patientDrug, newCapacity);
+    patientBill = java.util.Arrays.copyOf(patientBill == null ? new double[0] : patientBill, newCapacity);
+    pmax = newCapacity;
+}
+
+private static File resolveFile(String configuredPath) {
+    File configured = new File(configuredPath);
+    File nameOnly = new File(configured.getName());
+
+    // شغال من root المشروع
+    if (new File("src").isDirectory() || new File("README.md").exists()) {
+        return nameOnly;
+    }
+
+    // شغال من bin أو أى مكان تانى
+    if (configured.exists()) {
+        return configured;
+    }
+    if (nameOnly.exists()) {
+        return nameOnly;
+    }
+
+    File parent = new File("..", configured.getName());
+    if (parent.exists()) {
+        return parent;
+    }
+
+    return configuredPath.startsWith("..") ? nameOnly : configured;
+}
+
+private static String clean(String value) {
+    if (value == null) {
+        return "";
+    }
+    return value.replace(";", ",").replace("\r", " ").replace("\n", " ").trim();
 }
 }

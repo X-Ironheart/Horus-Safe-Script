@@ -1,3 +1,4 @@
 PatientName;Age;Gender;Disease;chronic;drug;bill
 John Doe;30;Male;Flu;No;Paracetamol;20.5
 Jane Smith;50;Female;Headache;Yes;Ibuprofen;
+anas;19;Male;Cardioprin 100 mg,Anticoagulant and cardiac prophylaxis,Easy bruising, nosebleeds, mild stomach upset, prolonged bleeding.,77;Anticoagulant;Aspirin 600 mg;42.0
