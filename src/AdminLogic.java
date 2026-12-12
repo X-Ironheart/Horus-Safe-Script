@@ -74,6 +74,27 @@ public class AdminLogic {
         return true;
     }
 
+    // إدارة المرضى
+
+    public static boolean updatePatient(int index, String name, int age, String gender,
+                                       String disease, String chronic, String drug, double bill) {
+        if (!MedicalLogic.isValidPatient(index)) {
+            return false;
+        }
+        if (name == null || name.trim().isEmpty()
+                || age < 1 || age > 120
+                || gender == null || gender.trim().isEmpty()
+                || disease == null || disease.trim().isEmpty()
+                || bill < 0) {
+            return false;
+        }
+
+        String chronicValue = MedicalLogic.isNoCondition(chronic) ? "None" : chronic.trim();
+        String drugValue = drug == null || drug.trim().isEmpty() ? "None" : drug.trim();
+        return Hospitaldata.update_patient(index, name.trim(), age, gender.trim(),
+                disease.trim(), chronicValue, drugValue, bill);
+    }
+
     // التقارير
 
     public static void printDrugTable() {

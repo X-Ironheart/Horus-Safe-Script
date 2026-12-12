@@ -5,7 +5,6 @@ import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.Scanner;
 
-// this is the main declaration of the Hospitaldata class, which contains static methods and variables for managing drug and patient data in a hospital setting.
 public class Hospitaldata {
 
 public static final String DRUGS_FILE = "../drugs_db.csv";
@@ -82,6 +81,7 @@ public static void save_drugs_file(){
     }
 }
 
+//ده هيبقا زي الميثود اللي فوق بس بكرا بقا ولا حاجه <<
 public static void load_patientlogs_file() {
     patients_count = 0;
     pmax = 0;
@@ -123,6 +123,7 @@ public static void load_patientlogs_file() {
                 }
             }
         }
+// read from fileScanner انا طلع عيني علشان افهم في ايرور ليه ...-_-
     } catch (FileNotFoundException e) {
         System.out.println("ُError loading patient logs file [file not found]: " + PATIENTS_FILE);
     }
@@ -168,6 +169,111 @@ public static boolean save_patientlogs(String name, int age, String gender, Stri
     return true;
 }
 
+public static boolean update_patient(int index, String name, int age, String gender,
+                                    String disease, String chronic, String drug, double bill) {
+    if (patientName == null || index < 0 || index >= patients_count || bill < 0) {
+        return false;
+    }
+
+    String safeName = clean(name);
+    String safeGender = clean(gender);
+    String safeDisease = clean(disease);
+    String safeChronic = clean(chronic);
+    String safeDrug = clean(drug);
+    if (safeName.isEmpty() || safeDisease.isEmpty()) {
+        return false;
+    }
+
+    String oldName = patientName[index];
+    String oldAge = patientAge[index];
+    String oldGender = patientGender[index];
+    String oldDisease = patientDisease[index];
+    String oldChronic = patientChronic[index];
+    String oldDrug = patientDrug[index];
+    double oldBill = patientBill[index];
+
+    patientName[index] = safeName;
+    patientAge[index] = String.valueOf(age);
+    patientGender[index] = safeGender;
+    patientDisease[index] = safeDisease;
+    patientChronic[index] = safeChronic;
+    patientDrug[index] = safeDrug;
+    patientBill[index] = bill;
+
+    String record = String.join(";", safeName, String.valueOf(age), safeGender,
+            safeDisease, safeChronic, safeDrug, String.valueOf(bill));
+
+    if (!writePatientRecord(index, record)) {
+        patientName[index] = oldName;
+        patientAge[index] = oldAge;
+        patientGender[index] = oldGender;
+        patientDisease[index] = oldDisease;
+        patientChronic[index] = oldChronic;
+        patientDrug[index] = oldDrug;
+        patientBill[index] = oldBill;
+        return false;
+    }
+    return true;
+}
+
+private static boolean writePatientRecord(int index, String record) {
+    File file = resolveFile(PATIENTS_FILE);
+    if (!file.exists()) {
+        return writeAllPatients(file);
+    }
+
+    java.util.ArrayList<String> lines = new java.util.ArrayList<>();
+    try (Scanner scanner = new Scanner(file)) {
+        while (scanner.hasNextLine()) {
+            lines.add(scanner.nextLine());
+        }
+    } catch (FileNotFoundException e) {
+        return false;
+    }
+
+    int seen = 0;
+    for (int i = 0; i < lines.size(); i++) {
+        String trimmed = lines.get(i).trim();
+        if (trimmed.isEmpty() || trimmed.contains("PatientName")) {
+            continue;
+        }
+        if (trimmed.split(";", -1).length != 7) {
+            continue;
+        }
+        if (seen == index) {
+            lines.set(i, record);
+            try (PrintWriter writer = new PrintWriter(new FileWriter(file, false))) {
+                for (String line : lines) {
+                    writer.println(line);
+                }
+                return true;
+            } catch (IOException e) {
+                System.out.println("Error updating patient log: " + e.getMessage());
+                return false;
+            }
+        }
+        seen++;
+    }
+
+    // The row was not found on disk (external edit); rebuild from memory.
+    return writeAllPatients(file);
+}
+
+private static boolean writeAllPatients(File file) {
+    try (PrintWriter writer = new PrintWriter(new FileWriter(file, false))) {
+        writer.println("PatientName;Age;Gender;Disease;chronic;drug;bill");
+        for (int i = 0; i < patients_count; i++) {
+            writer.println(String.join(";", patientName[i], patientAge[i], patientGender[i],
+                    patientDisease[i], patientChronic[i], patientDrug[i],
+                    String.valueOf(patientBill[i])));
+        }
+        return true;
+    } catch (IOException e) {
+        System.out.println("Error saving patient log: " + e.getMessage());
+        return false;
+    }
+}
+
 public static void add_drug(String name, String targetDisease, String contraindications, double price) {
     ensureDrugCapacity(drugs_count + 1);
     drug_name[drugs_count] = clean(name);
@@ -207,7 +313,7 @@ private static void ensurePatientCapacity(int needed) {
     pmax = newCapacity;
 }
 
-private static File resolveFile(String configuredPath) {
+public static File resolveFile(String configuredPath) {
     File configured = new File(configuredPath);
     File nameOnly = new File(configured.getName());
 

@@ -1,4 +1,4 @@
-﻿DrugName;TargetDisease;Contraindications;Price
+DrugName;TargetDisease;Contraindications;Price
 Panadol 500 mg;Analgesic and antipyretic;Nausea, mild stomach upset, rare allergic skin rash.;21
 Tylenol 1000 mg;Analgesic and antipyretic;Nausea, mild stomach upset, liver strain in high doses.;61
 Febrectal 500 mg;Analgesic and antipyretic;Nausea, mild abdominal discomfort, rare skin rash.;82
@@ -20,3 +20,487 @@ Xarelto 20 mg;Anticoagulant and cardiac prophylaxis;Easy bruising, prolonged ble
 Celebrex 200 mg;Selective anti-inflammatory;Abdominal pain, indigestion, fluid retention, headache.;56
 Arcoxia 90 mg;Selective anti-inflammatory;Stomach discomfort, mild blood pressure elevation, fluid retention.;85
 Mobic 15 mg;Selective anti-inflammatory;Indigestion, nausea, mild abdominal pain, dizziness.;48
+Motrin 600 mg;Analgesic and anti-inflammatory;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;19
+Aleve 500 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;19
+Mobic 400 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;16
+Indocin 500 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;24
+Ponstan 600 mg;Analgesic and anti-inflammatory;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;55
+Feldene 800 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;77
+Toradol 200 mg;Short-term analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;41
+Tramal 100 mg;Moderate to severe pain;Hypersensitivity, severe respiratory depression, untreated opioid addiction, acute head injury, MAO inhibitor use within 14 days.;89
+Ultram 200 mg;Moderate to severe pain;Hypersensitivity, severe respiratory depression, untreated opioid addiction, acute head injury, MAO inhibitor use within 14 days.;109
+Contramal 400 mg;Moderate to severe pain;Hypersensitivity, severe respiratory depression, untreated opioid addiction, acute head injury, MAO inhibitor use within 14 days.;59
+Morphine 50 mg;Severe pain relief;Hypersensitivity, severe respiratory depression, untreated opioid addiction, acute head injury, MAO inhibitor use within 14 days.;104
+Ciproxin 500 mg;Urinary and respiratory infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;42
+Cipro 750 mg;Bacterial infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;57
+Tavanic 200 mg;Respiratory and urinary infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;48
+Levaquin 400 mg;Bacterial infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;105
+Avelox 500 mg;Respiratory infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;101
+Noroxin 750 mg;Urinary infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;87
+Zithromax 600 mg;Respiratory and skin infection;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;98
+Azithral 250 mg;Bacterial infection;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;103
+Biaxin 500 mg;Bacterial infection and H. pylori ulcer;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;85
+Klacid 600 mg;Respiratory infection;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;66
+Erythrocin 250 mg;Bacterial infection;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;55
+Vibramycin 250 mg;Bacterial infection and acne;Tetracycline hypersensitivity, pregnancy, breastfeeding, children under 8 years, severe kidney impairment.;88
+Doxy 500 mg;Bacterial infection;Tetracycline hypersensitivity, pregnancy, breastfeeding, children under 8 years, severe kidney impairment.;24
+Minocin 100 mg;Bacterial infection;Tetracycline hypersensitivity, pregnancy, breastfeeding, children under 8 years, severe kidney impairment.;41
+Tetracycline 250 mg;Bacterial infection;Tetracycline hypersensitivity, pregnancy, breastfeeding, children under 8 years, severe kidney impairment.;89
+Gentamicin 120 mg;Bacterial infection;Aminoglycoside hypersensitivity, severe kidney impairment, myasthenia gravis, prior ototoxicity.;98
+Amikacin 160 mg;Severe bacterial infection;Aminoglycoside hypersensitivity, severe kidney impairment, myasthenia gravis, prior ototoxicity.;82
+Vancocin 20 mg;Resistant bacterial infection;Hypersensitivity to the active ingredient or any excipients.;65
+Merrem 50 mg;Severe bacterial infection;Hypersensitivity to the active ingredient or any excipients.;74
+Primaxin 100 mg;Severe bacterial infection;Hypersensitivity to the active ingredient or any excipients.;18
+Invanz 200 mg;Bacterial infection;Hypersensitivity to the active ingredient or any excipients.;18
+Flagyl 500 mg;Parasitic and anaerobic bacterial infection;Hypersensitivity to the active ingredient or any excipients.;65
+Metronidazol 10 mg;Anaerobic infection;Hypersensitivity to the active ingredient or any excipients.;30
+Macrodantin 20 mg;Urinary infection;Hypersensitivity to the active ingredient or any excipients.;34
+Bactrim 400 mg;Urinary and respiratory infection;Sulfonamide hypersensitivity, low platelets, severe liver or kidney impairment, late pregnancy and breastfeeding.;32
+Septrin 800 mg;Bacterial infection;Sulfonamide hypersensitivity, low platelets, severe liver or kidney impairment, late pregnancy and breastfeeding.;67
+Rifadin 200 mg;Pulmonary tuberculosis;Hypersensitivity to the active ingredient or any excipients.;19
+INH 500 mg;Pulmonary tuberculosis;Hypersensitivity to the active ingredient or any excipients.;31
+Myambutol 10 mg;Pulmonary tuberculosis;Hypersensitivity to the active ingredient or any excipients.;62
+Dalacin 20 mg;Bacterial infection;Hypersensitivity to the active ingredient or any excipients.;72
+Cleocin 50 mg;Bacterial infection;Hypersensitivity to the active ingredient or any excipients.;19
+Zyvox 100 mg;Resistant bacterial infection;Hypersensitivity to the active ingredient or any excipients.;18
+Cubicin 200 mg;Resistant bacterial infection;Hypersensitivity to the active ingredient or any excipients.;19
+Monuril 500 mg;Uncomplicated urinary infection;Hypersensitivity to the active ingredient or any excipients.;60
+Tinidazole 10 mg;Parasitic infection;Hypersensitivity to the active ingredient or any excipients.;81
+Norflox 400 mg;Urinary infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;82
+Sparfloxacin 750 mg;Bacterial infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;106
+Gatifloxacin 200 mg;Bacterial infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;89
+Gemifloxacin 400 mg;Bacterial infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;86
+Telithromycin 500 mg;Respiratory infection;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;99
+Fidaxomicin 500 mg;Clostridioides difficile infection;Hypersensitivity to the active ingredient or any excipients.;29
+Zovirax 200 mg;Herpes infection;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;175
+Acyclovir 400 mg;Herpes infection;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;150
+Valtrex 800 mg;Herpes infection;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;162
+Famvir 200 mg;Herpes infection;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;173
+Tamiflu 400 mg;Influenza;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;142
+Relenza 800 mg;Influenza;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;141
+Veklury 200 mg;COVID-19;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;174
+Paxlovid 400 mg;COVID-19;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;189
+Kaletra 800 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;128
+Sustiva 200 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;171
+Viread 400 mg;HIV / hepatitis B;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;163
+Truvada 800 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;147
+Viramune 200 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;189
+Retrovir 400 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;141
+Epivir 800 mg;HIV / hepatitis B;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;183
+Ziagen 200 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;166
+Prezista 400 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;130
+Reyataz 800 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;156
+Isentress 200 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;170
+Tivicay 400 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;149
+Biktarvy 800 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;124
+Sovaldi 200 mg;Hepatitis C;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;142
+Harvoni 400 mg;Hepatitis C;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;147
+Rebetol 800 mg;Hepatitis C;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;137
+Intron A 200 mg;Hepatitis B or C;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;151
+Avigan 400 mg;Influenza and COVID-19;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;158
+Lagevrio 800 mg;COVID-19;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;175
+Diflucan 400 mg;Fungal infection;Azole antifungal hypersensitivity, acute liver impairment, interactions with CYP3A4-metabolized and QT-prolonging drugs.;96
+Fluconazol 100 mg;Fungal infection;Azole antifungal hypersensitivity, acute liver impairment, interactions with CYP3A4-metabolized and QT-prolonging drugs.;63
+Sporanox 150 mg;Fungal infection;Azole antifungal hypersensitivity, acute liver impairment, interactions with CYP3A4-metabolized and QT-prolonging drugs.;78
+Vfend 200 mg;Invasive fungal infection;Azole antifungal hypersensitivity, acute liver impairment, interactions with CYP3A4-metabolized and QT-prolonging drugs.;69
+Noxafil 400 mg;Invasive fungal infection;Azole antifungal hypersensitivity, acute liver impairment, interactions with CYP3A4-metabolized and QT-prolonging drugs.;81
+Cresemba 100 mg;Invasive fungal infection;Azole antifungal hypersensitivity, acute liver impairment, interactions with CYP3A4-metabolized and QT-prolonging drugs.;92
+Fungizone 100 mg;Severe fungal infection;Hypersensitivity to the active ingredient or any excipients.;57
+AmBisome 200 mg;Severe fungal infection;Hypersensitivity to the active ingredient or any excipients.;29
+Mycostatin 30 g;Oral fungal infection;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;52
+Canesten 1%;Skin fungal infection;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;82
+Daktarin 0.5%;Skin fungal infection;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;79
+Nizoral 200 mg;Fungal infection and scalp ringworm;Azole antifungal hypersensitivity, acute liver impairment, interactions with CYP3A4-metabolized and QT-prolonging drugs.;95
+Lamisil 100 mg;Nail fungal infection;Hypersensitivity to the active ingredient or any excipients.;33
+Cancidas 200 mg;Invasive fungal infection;Hypersensitivity to the active ingredient or any excipients.;38
+Mycamine 500 mg;Invasive fungal infection;Hypersensitivity to the active ingredient or any excipients.;67
+Eraxis 10 mg;Invasive fungal infection;Hypersensitivity to the active ingredient or any excipients.;78
+Ancobon 20 mg;Fungal infection;Hypersensitivity to the active ingredient or any excipients.;22
+Norvasc 2.5 mg;High blood pressure and angina;Calcium channel blocker hypersensitivity, severe hypotension, unstable heart failure, severe aortic stenosis.;62
+Amlodipin 5 mg;High blood pressure;Calcium channel blocker hypersensitivity, severe hypotension, unstable heart failure, severe aortic stenosis.;45
+Adalat 10 mg;High blood pressure and angina;Calcium channel blocker hypersensitivity, severe hypotension, unstable heart failure, severe aortic stenosis.;53
+Procardia 20 mg;Angina;Calcium channel blocker hypersensitivity, severe hypotension, unstable heart failure, severe aortic stenosis.;37
+Cardizem 2.5 mg;High blood pressure and angina;Calcium channel blocker hypersensitivity, severe hypotension, unstable heart failure, severe aortic stenosis.;75
+Isoptin 5 mg;Arrhythmia and high blood pressure;Calcium channel blocker hypersensitivity, severe hypotension, unstable heart failure, severe aortic stenosis.;72
+Plendil 10 mg;High blood pressure;Calcium channel blocker hypersensitivity, severe hypotension, unstable heart failure, severe aortic stenosis.;42
+Lercadip 20 mg;High blood pressure;Calcium channel blocker hypersensitivity, severe hypotension, unstable heart failure, severe aortic stenosis.;64
+Altace 2.5 mg;High blood pressure and heart failure;Hypersensitivity, prior angioedema with ACE inhibitors, pregnancy, bilateral renal artery stenosis, hyperkalemia.;54
+Vasotec 5 mg;High blood pressure and heart failure;Hypersensitivity, prior angioedema with ACE inhibitors, pregnancy, bilateral renal artery stenosis, hyperkalemia.;53
+Zestril 10 mg;High blood pressure;Hypersensitivity, prior angioedema with ACE inhibitors, pregnancy, bilateral renal artery stenosis, hyperkalemia.;77
+Capoten 20 mg;High blood pressure;Hypersensitivity, prior angioedema with ACE inhibitors, pregnancy, bilateral renal artery stenosis, hyperkalemia.;42
+Coversyl 2.5 mg;High blood pressure;Hypersensitivity, prior angioedema with ACE inhibitors, pregnancy, bilateral renal artery stenosis, hyperkalemia.;43
+Cozaar 50 mg;High blood pressure;Hypersensitivity, pregnancy, bilateral renal artery stenosis, severe liver impairment, hyperkalemia.;93
+Diovan 100 mg;High blood pressure and heart failure;Hypersensitivity, pregnancy, bilateral renal artery stenosis, severe liver impairment, hyperkalemia.;94
+Avapro 150 mg;High blood pressure and diabetic kidney disease;Hypersensitivity, pregnancy, bilateral renal artery stenosis, severe liver impairment, hyperkalemia.;102
+Benicar 25 mg;High blood pressure;Hypersensitivity, pregnancy, bilateral renal artery stenosis, severe liver impairment, hyperkalemia.;107
+Micardis 50 mg;High blood pressure;Hypersensitivity, pregnancy, bilateral renal artery stenosis, severe liver impairment, hyperkalemia.;87
+Atacand 100 mg;High blood pressure and heart failure;Hypersensitivity, pregnancy, bilateral renal artery stenosis, severe liver impairment, hyperkalemia.;99
+Bystolic 100 mg;High blood pressure;Beta-blocker hypersensitivity, uncontrolled asthma, severe bradycardia, untreated second- or third-degree AV block.;27
+Lopressor 10 mg;High blood pressure and angina;Beta-blocker hypersensitivity, uncontrolled asthma, severe bradycardia, untreated second- or third-degree AV block.;85
+Toprol-XL 25 mg;High blood pressure and heart failure;Beta-blocker hypersensitivity, uncontrolled asthma, severe bradycardia, untreated second- or third-degree AV block.;35
+Tenormin 50 mg;High blood pressure and angina;Beta-blocker hypersensitivity, uncontrolled asthma, severe bradycardia, untreated second- or third-degree AV block.;30
+Inderal 100 mg;High blood pressure and arrhythmia;Beta-blocker hypersensitivity, uncontrolled asthma, severe bradycardia, untreated second- or third-degree AV block.;29
+Concor 10 mg;High blood pressure and heart failure;Beta-blocker hypersensitivity, uncontrolled asthma, severe bradycardia, untreated second- or third-degree AV block.;78
+Coreg 25 mg;Heart failure;Beta-blocker hypersensitivity, uncontrolled asthma, severe bradycardia, untreated second- or third-degree AV block.;32
+Trandate 50 mg;High blood pressure;Beta-blocker hypersensitivity, uncontrolled asthma, severe bradycardia, untreated second- or third-degree AV block.;75
+Lasix 100 mg;Edema and high blood pressure;Hypersensitivity (including sulfonamides for thiazide diuretics), acute kidney impairment, low potassium or sodium, severe dehydration.;43
+Furosemid 12.5 mg;Edema;Hypersensitivity (including sulfonamides for thiazide diuretics), acute kidney impairment, low potassium or sodium, severe dehydration.;52
+Bumex 25 mg;Edema;Hypersensitivity (including sulfonamides for thiazide diuretics), acute kidney impairment, low potassium or sodium, severe dehydration.;43
+Demadex 50 mg;Edema and heart failure;Hypersensitivity (including sulfonamides for thiazide diuretics), acute kidney impairment, low potassium or sodium, severe dehydration.;86
+Microzide 100 mg;High blood pressure;Hypersensitivity (including sulfonamides for thiazide diuretics), acute kidney impairment, low potassium or sodium, severe dehydration.;44
+Hygroton 12.5 mg;High blood pressure;Hypersensitivity (including sulfonamides for thiazide diuretics), acute kidney impairment, low potassium or sodium, severe dehydration.;38
+Lozol 25 mg;High blood pressure;Hypersensitivity (including sulfonamides for thiazide diuretics), acute kidney impairment, low potassium or sodium, severe dehydration.;58
+Aldactone 50 mg;Edema and heart failure;Hypersensitivity (including sulfonamides for thiazide diuretics), acute kidney impairment, low potassium or sodium, severe dehydration.;87
+Inspra 100 mg;Heart failure after myocardial infarction;Hypersensitivity (including sulfonamides for thiazide diuretics), acute kidney impairment, low potassium or sodium, severe dehydration.;81
+Lipitor 10 mg;High cholesterol;Statin hypersensitivity, active liver disease or persistently elevated liver enzymes, pregnancy and breastfeeding.;94
+Crestor 20 mg;High cholesterol;Statin hypersensitivity, active liver disease or persistently elevated liver enzymes, pregnancy and breastfeeding.;93
+Zocor 40 mg;High cholesterol;Statin hypersensitivity, active liver disease or persistently elevated liver enzymes, pregnancy and breastfeeding.;90
+Pravachol 80 mg;High cholesterol;Statin hypersensitivity, active liver disease or persistently elevated liver enzymes, pregnancy and breastfeeding.;73
+Mevacor 10 mg;High cholesterol;Statin hypersensitivity, active liver disease or persistently elevated liver enzymes, pregnancy and breastfeeding.;72
+Lescol 20 mg;High cholesterol;Statin hypersensitivity, active liver disease or persistently elevated liver enzymes, pregnancy and breastfeeding.;105
+Livalo 40 mg;High cholesterol;Statin hypersensitivity, active liver disease or persistently elevated liver enzymes, pregnancy and breastfeeding.;110
+Zetia 80 mg;High cholesterol;Statin hypersensitivity, active liver disease or persistently elevated liver enzymes, pregnancy and breastfeeding.;74
+Tricor 10 mg;High triglycerides;Statin hypersensitivity, active liver disease or persistently elevated liver enzymes, pregnancy and breastfeeding.;122
+Plavix 100 mg;Anticoagulation and stroke;Hypersensitivity, active bleeding or high bleeding risk, active peptic ulcer, coagulation disorder.;90
+Effient 75 mg;Anticoagulation after stent;Hypersensitivity, active bleeding or high bleeding risk, active peptic ulcer, coagulation disorder.;27
+Brilinta 81 mg;Anticoagulation after stent;Hypersensitivity, active bleeding or high bleeding risk, active peptic ulcer, coagulation disorder.;73
+Coumadin 5 mg;Anticoagulation;Hypersensitivity, active bleeding, severe liver impairment, pregnancy (per drug), interactions with other anticoagulants.;141
+Xarelto 10 mg;Anticoagulation and atrial fibrillation;Hypersensitivity, active bleeding, severe liver impairment, pregnancy (per drug), interactions with other anticoagulants.;130
+Eliquis 20 mg;Anticoagulation and atrial fibrillation;Hypersensitivity, active bleeding, severe liver impairment, pregnancy (per drug), interactions with other anticoagulants.;127
+Pradaxa 40 mg;Anticoagulation and atrial fibrillation;Hypersensitivity, active bleeding, severe liver impairment, pregnancy (per drug), interactions with other anticoagulants.;100
+Lixiana 2.5 mg;Anticoagulation;Hypersensitivity, active bleeding, severe liver impairment, pregnancy (per drug), interactions with other anticoagulants.;105
+Clexane 5 mg;Anticoagulation;Hypersensitivity, active bleeding, severe liver impairment, pregnancy (per drug), interactions with other anticoagulants.;99
+Fragmin 10 mg;Anticoagulation;Hypersensitivity, active bleeding, severe liver impairment, pregnancy (per drug), interactions with other anticoagulants.;103
+Arixtra 20 mg;Anticoagulation;Hypersensitivity, active bleeding, severe liver impairment, pregnancy (per drug), interactions with other anticoagulants.;126
+Nitrostat 200 mg;Angina;Hypersensitivity to the active ingredient or any excipients.;76
+Isordil 500 mg;Angina;Hypersensitivity to the active ingredient or any excipients.;44
+Imdur 10 mg;Angina;Hypersensitivity to the active ingredient or any excipients.;41
+Apresoline 20 mg;High blood pressure;Hypersensitivity to the active ingredient or any excipients.;80
+Minipress 50 mg;High blood pressure;Hypersensitivity to the active ingredient or any excipients.;62
+Hytrin 10 mg;High blood pressure and enlarged prostate;Hypersensitivity, kidney or liver impairment, pregnancy, urinary obstruction or narrow-angle glaucoma with anticholinergics.;56
+Cardura 2 mg;High blood pressure and enlarged prostate;Hypersensitivity, kidney or liver impairment, pregnancy, urinary obstruction or narrow-angle glaucoma with anticholinergics.;54
+Catapres 500 mg;High blood pressure;Hypersensitivity to the active ingredient or any excipients.;67
+Aldomet 10 mg;High blood pressure during pregnancy;Hypersensitivity to the active ingredient or any excipients.;28
+Glucophage 50 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;88
+Metformin 100 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;80
+Daonil 5 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;84
+Glucotrol 10 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;90
+Diamicron 25 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;53
+Amaryl 50 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;99
+Actos 100 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;61
+Januvia 5 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;63
+Galvus 10 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;111
+Onglyza 25 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;85
+Tradjenta 50 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;60
+Jardiance 100 mg;Type 2 diabetes and heart failure;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;102
+Farxiga 5 mg;Type 2 diabetes and heart failure;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;51
+Invokana 10 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;98
+Victoza 25 mg;Type 2 diabetes and obesity;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;81
+Saxenda 50 mg;Obesity;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;53
+Trulicity 100 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;104
+Ozempic 5 mg;Type 2 diabetes;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;72
+Wegovy 10 mg;Obesity;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;56
+Mounjaro 25 mg;Type 2 diabetes and obesity;Hypersensitivity, ketoacidosis, severe kidney or liver impairment, recurrent hypoglycemia, pregnancy (per drug).;48
+Lantus 3.5 mL pen;Type 1 and type 2 diabetes;Insulin or product component hypersensitivity, acute hypoglycemia, severe liver or kidney disorder.;161
+Levemir 10 mL vial;Diabetes;Insulin or product component hypersensitivity, acute hypoglycemia, severe liver or kidney disorder.;184
+Tresiba 100 IU/mL pen;Diabetes;Insulin or product component hypersensitivity, acute hypoglycemia, severe liver or kidney disorder.;174
+Humalog 100 IU/mL;Diabetes;Insulin or product component hypersensitivity, acute hypoglycemia, severe liver or kidney disorder.;177
+NovoLog 3.5 mL pen;Diabetes;Insulin or product component hypersensitivity, acute hypoglycemia, severe liver or kidney disorder.;168
+Humulin R 10 mL vial;Diabetes;Insulin or product component hypersensitivity, acute hypoglycemia, severe liver or kidney disorder.;172
+Synthroid 100 mg;Hypothyroidism;Hypersensitivity to the active ingredient or any excipients.;72
+Euthyrox 200 mg;Hypothyroidism;Hypersensitivity to the active ingredient or any excipients.;50
+Tapazole 500 mg;Hyperthyroidism;Hypersensitivity to the active ingredient or any excipients.;80
+Deltasone 20 mg;Inflammation and immune diseases;Hypersensitivity, untreated infection, uncontrolled diabetes, uncontrolled high blood pressure, peptic ulcer, pregnancy (assess per case).;47
+Medrol 40 mg;Inflammation and immune diseases;Hypersensitivity, untreated infection, uncontrolled diabetes, uncontrolled high blood pressure, peptic ulcer, pregnancy (assess per case).;81
+Decadron 5 mg;Inflammation and edema;Hypersensitivity, untreated infection, uncontrolled diabetes, uncontrolled high blood pressure, peptic ulcer, pregnancy (assess per case).;60
+Propecia 2 mg;Hair loss and enlarged prostate;Hypersensitivity, kidney or liver impairment, pregnancy, urinary obstruction or narrow-angle glaucoma with anticholinergics.;97
+Avodart 4 mg;Enlarged prostate;Hypersensitivity, kidney or liver impairment, pregnancy, urinary obstruction or narrow-angle glaucoma with anticholinergics.;69
+Flomax 5 mg;Enlarged prostate;Hypersensitivity, kidney or liver impairment, pregnancy, urinary obstruction or narrow-angle glaucoma with anticholinergics.;103
+Viagra 10 mg;Erectile dysfunction;Hypersensitivity to the active ingredient or any excipients.;60
+Cialis 20 mg;Erectile dysfunction;Hypersensitivity to the active ingredient or any excipients.;55
+Ventolin 50 mg;Asthma and shortness of breath;Hypersensitivity to the active ingredient or any excipients.;25
+ProAir 100 mg;Asthma;Hypersensitivity to the active ingredient or any excipients.;47
+Bricanyl 200 mg;Asthma;Hypersensitivity to the active ingredient or any excipients.;68
+Foradil 500 mg;Asthma and COPD;Hypersensitivity to the active ingredient or any excipients.;23
+Serevent 10 mg;Asthma and COPD;Hypersensitivity to the active ingredient or any excipients.;22
+Spiriva 20 mg;COPD;Hypersensitivity to the active ingredient or any excipients.;52
+Atrovent 50 mg;Asthma and COPD;Hypersensitivity to the active ingredient or any excipients.;29
+Tudorza 100 mg;COPD;Hypersensitivity to the active ingredient or any excipients.;63
+Seebri 200 mg;COPD;Hypersensitivity to the active ingredient or any excipients.;60
+Anoro 500 mg;COPD;Hypersensitivity to the active ingredient or any excipients.;39
+Onbrez 10 mg;COPD;Hypersensitivity to the active ingredient or any excipients.;82
+Qvar 10 mg;Inhalational asthma;Hypersensitivity, untreated infection, uncontrolled diabetes, uncontrolled high blood pressure, peptic ulcer, pregnancy (assess per case).;90
+Pulmicort 20 mg;Inhalational asthma;Hypersensitivity, untreated infection, uncontrolled diabetes, uncontrolled high blood pressure, peptic ulcer, pregnancy (assess per case).;79
+Flixotide 40 mg;Inhalational asthma;Hypersensitivity, untreated infection, uncontrolled diabetes, uncontrolled high blood pressure, peptic ulcer, pregnancy (assess per case).;56
+Nasonex 5 mg;Allergic rhinitis;Hypersensitivity, untreated infection, uncontrolled diabetes, uncontrolled high blood pressure, peptic ulcer, pregnancy (assess per case).;62
+Singulair 500 mg;Asthma and allergy;Hypersensitivity to the active ingredient or any excipients.;50
+Theo-Dur 10 mg;Asthma and COPD;Hypersensitivity to the active ingredient or any excipients.;62
+Mucomyst 20 mg;Expectorant;Hypersensitivity to the active ingredient or any excipients.;43
+Mucosolvan 50 mg;Expectorant;Hypersensitivity to the active ingredient or any excipients.;31
+Xolair 400 mg/20 mL;Allergic asthma;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2123
+Nucala 50 mg/mL;Eosinophilic asthma;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2396
+Dupixent 25 mg/mL;Dermatitis and asthma;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2349
+Prilosec 10 mg;Ulcer and reflux;Hypersensitivity to the active ingredient or any excipients.;81
+Nexium 20 mg;Reflux and ulcer;Hypersensitivity to the active ingredient or any excipients.;18
+Protonix 50 mg;Reflux and ulcer;Hypersensitivity to the active ingredient or any excipients.;45
+Aciphex 100 mg;Gastroesophageal reflux;Hypersensitivity to the active ingredient or any excipients.;24
+Prevacid 200 mg;Peptic ulcer;Hypersensitivity to the active ingredient or any excipients.;62
+Dexilant 500 mg;Gastroesophageal reflux;Hypersensitivity to the active ingredient or any excipients.;73
+Pepcid 10 mg;Ulcer and reflux;Hypersensitivity to the active ingredient or any excipients.;55
+Axid 20 mg;Peptic ulcer;Hypersensitivity to the active ingredient or any excipients.;58
+Tagamet 50 mg;Peptic ulcer;Hypersensitivity to the active ingredient or any excipients.;25
+Carafate 100 mg;Peptic ulcer;Hypersensitivity to the active ingredient or any excipients.;39
+Cytotec 200 mg;Ulcer and medical abortion;Hypersensitivity to the active ingredient or any excipients.;49
+Reglan 500 mg;Nausea and reflux;Hypersensitivity to the active ingredient or any excipients.;59
+Motilium 10 mg;Nausea and vomiting;Hypersensitivity to the active ingredient or any excipients.;26
+Zofran 20 mg;Nausea and vomiting;Hypersensitivity to the active ingredient or any excipients.;82
+Kytril 50 mg;Vomiting after chemotherapy;Hypersensitivity to the active ingredient or any excipients.;27
+Dramamine 100 mg;Motion sickness;Hypersensitivity to the active ingredient or any excipients.;18
+Imodium 200 mg;Diarrhea;Hypersensitivity to the active ingredient or any excipients.;42
+Duphalac 500 mg;Constipation and hepatic encephalopathy;Hypersensitivity to the active ingredient or any excipients.;50
+Xifaxan 10 mg;Diarrhea and irritable bowel syndrome;Hypersensitivity to the active ingredient or any excipients.;37
+Asacol 20 mg;Colitis;Hypersensitivity to the active ingredient or any excipients.;53
+Pentasa 50 mg;Colitis;Hypersensitivity to the active ingredient or any excipients.;34
+Azulfidine 800 mg;Colitis and arthritis;Sulfonamide hypersensitivity, low platelets, severe liver or kidney impairment, late pregnancy and breastfeeding.;81
+Remicade 50 mg/mL;Inflammatory bowel disease and arthritis;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2294
+Humira 25 mg/mL;Arthritis and inflammatory bowel disease;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2114
+Entyvio 100 mg/5 mL;Colitis;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2250
+Tegretol 300 mg;Epilepsy and neuropathic pain;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;123
+Trileptal 500 mg;Epilepsy;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;90
+Dilantin 1000 mg;Epilepsy;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;104
+Depakote 100 mg;Epilepsy and bipolar disorder;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;98
+Lamictal 200 mg;Epilepsy and bipolar disorder;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;92
+Keppra 300 mg;Epilepsy;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;106
+Topamax 500 mg;Epilepsy and migraine;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;85
+Neurontin 1000 mg;Neuropathic pain and epilepsy;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;107
+Lyrica 100 mg;Neuropathic pain and anxiety;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;107
+Vimpat 200 mg;Epilepsy;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;120
+Zonegran 300 mg;Epilepsy;Hypersensitivity, liver or kidney impairment depending on the drug, pregnancy (assess per drug), mood or behavioral disorders.;121
+Klonopin 5 mg;Epilepsy and anxiety;Benzodiazepine hypersensitivity, severe respiratory depression, myasthenia gravis, alcohol or substance abuse.;30
+Valium 10 mg;Anxiety and muscle spasm;Benzodiazepine hypersensitivity, severe respiratory depression, myasthenia gravis, alcohol or substance abuse.;90
+Ativan 0.5 mg;Anxiety;Benzodiazepine hypersensitivity, severe respiratory depression, myasthenia gravis, alcohol or substance abuse.;79
+Xanax 1 mg;Anxiety;Benzodiazepine hypersensitivity, severe respiratory depression, myasthenia gravis, alcohol or substance abuse.;50
+Stilnox 2 mg;Insomnia;Benzodiazepine hypersensitivity, severe respiratory depression, myasthenia gravis, alcohol or substance abuse.;81
+Lunesta 5 mg;Insomnia;Benzodiazepine hypersensitivity, severe respiratory depression, myasthenia gravis, alcohol or substance abuse.;60
+Prozac 100 mg;Depression and anxiety;Hypersensitivity, MAO inhibitor use, QT prolongation, untreated mania, bleeding tendency (with SSRIs).;111
+Zoloft 10 mg;Depression and anxiety;Hypersensitivity, MAO inhibitor use, QT prolongation, untreated mania, bleeding tendency (with SSRIs).;56
+Paxil 20 mg;Depression and anxiety;Hypersensitivity, MAO inhibitor use, QT prolongation, untreated mania, bleeding tendency (with SSRIs).;68
+Celexa 40 mg;Depression;Hypersensitivity, MAO inhibitor use, QT prolongation, untreated mania, bleeding tendency (with SSRIs).;82
+Lexapro 50 mg;Depression and anxiety;Hypersensitivity, MAO inhibitor use, QT prolongation, untreated mania, bleeding tendency (with SSRIs).;79
+Effexor 100 mg;Depression and anxiety;Hypersensitivity, MAO inhibitor use, QT prolongation, untreated mania, bleeding tendency (with SSRIs).;67
+Cymbalta 10 mg;Depression and neuropathic pain;Hypersensitivity, MAO inhibitor use, QT prolongation, untreated mania, bleeding tendency (with SSRIs).;91
+Remeron 20 mg;Depression and insomnia;Hypersensitivity, MAO inhibitor use, QT prolongation, untreated mania, bleeding tendency (with SSRIs).;76
+Wellbutrin 40 mg;Depression and smoking cessation;Hypersensitivity, MAO inhibitor use, QT prolongation, untreated mania, bleeding tendency (with SSRIs).;62
+Lithobid 100 mg;Bipolar disorder;Hypersensitivity to the active ingredient or any excipients.;63
+Haldol 100 mg;Schizophrenia and psychosis;Hypersensitivity, dementia in the elderly, QT arrhythmia, low potassium or magnesium, pregnancy (assess per drug).;121
+Risperdal 2 mg;Schizophrenia;Hypersensitivity, dementia in the elderly, QT arrhythmia, low potassium or magnesium, pregnancy (assess per drug).;109
+Zyprexa 5 mg;Schizophrenia and bipolar disorder;Hypersensitivity, dementia in the elderly, QT arrhythmia, low potassium or magnesium, pregnancy (assess per drug).;140
+Seroquel 10 mg;Schizophrenia and bipolar disorder;Hypersensitivity, dementia in the elderly, QT arrhythmia, low potassium or magnesium, pregnancy (assess per drug).;93
+Abilify 25 mg;Schizophrenia and depression;Hypersensitivity, dementia in the elderly, QT arrhythmia, low potassium or magnesium, pregnancy (assess per drug).;89
+Ritalin 100 mg;Attention deficit disorder;Hypersensitivity to the active ingredient or any excipients.;41
+Concerta 200 mg;Attention deficit disorder;Hypersensitivity to the active ingredient or any excipients.;63
+Vyvanse 500 mg;Attention deficit disorder;Hypersensitivity to the active ingredient or any excipients.;66
+Strattera 10 mg;Attention deficit disorder;Hypersensitivity to the active ingredient or any excipients.;62
+Aricept 20 mg;Alzheimer's disease;Hypersensitivity to the active ingredient or any excipients.;30
+Namenda 50 mg;Alzheimer's disease;Hypersensitivity to the active ingredient or any excipients.;80
+Sinemet 100 mg;Parkinson's disease;Hypersensitivity to the active ingredient or any excipients.;43
+Mirapex 200 mg;Parkinson's disease;Hypersensitivity to the active ingredient or any excipients.;44
+Flexeril 500 mg;Muscle spasm;Hypersensitivity to the active ingredient or any excipients.;75
+Trexall 250 mg;Cancer and arthritis;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;882
+Cytoxan 500 mg;Cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;892
+Adriamycin 25 mg;Cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;875
+Taxol 50 mg;Cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;970
+Taxotere 100 mg;Cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;994
+Platinol 250 mg;Cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;985
+Paraplatin 500 mg;Cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;886
+Eloxatin 25 mg;Colon cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;986
+Xeloda 50 mg;Breast and colon cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;755
+Gemzar 100 mg;Cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;764
+Camptosar 250 mg;Colon cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;788
+VePesid 500 mg;Cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;838
+Oncovin 25 mg;Cancer;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;882
+Gleevec 100 mg;Leukemia;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1699
+Sprycel 150 mg;Leukemia;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1738
+Tasigna 200 mg;Leukemia;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1711
+Iressa 400 mg;Lung cancer;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1615
+Tagrisso 50 mg;Lung cancer;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1844
+Xalkori 100 mg;Lung cancer;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1730
+Herceptin 400 mg/20 mL;Breast cancer;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2130
+Rituxan 50 mg/mL;Leukemia and arthritis;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2247
+Avastin 25 mg/mL;Cancer;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2226
+Opdivo 100 mg/5 mL;Cancer;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2125
+Keytruda 400 mg/20 mL;Cancer;Antibody hypersensitivity, uncontrolled active infection, immune disorder, pregnancy and breastfeeding (per drug).;2341
+Lynparza 150 mg;Ovarian cancer;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1849
+Ibrance 200 mg;Breast cancer;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1692
+Xtandi 400 mg;Prostate cancer;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1616
+Zytiga 50 mg;Prostate cancer;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1632
+Revlimid 50 mg;Leukemia;Hypersensitivity, severe bone marrow suppression, uncontrolled active infection, liver or kidney impairment, pregnancy and breastfeeding.;978
+Velcade 150 mg;Leukemia;Hypersensitivity, strong CYP3A4 interactions, liver impairment, QT arrhythmia, pregnancy and breastfeeding.;1692
+Timoptic 10 mg;High eye pressure (glaucoma);Beta-blocker hypersensitivity, uncontrolled asthma, severe bradycardia, untreated second- or third-degree AV block.;27
+Xalatan 10 mL;High eye pressure (glaucoma);Hypersensitivity to eye drop or ointment components, herpetic keratitis with steroids, high eye pressure with steroids.;58
+Travatan 1%;High eye pressure (glaucoma);Hypersensitivity to eye drop or ointment components, herpetic keratitis with steroids, high eye pressure with steroids.;108
+Lumigan 0.5%;High eye pressure (glaucoma);Hypersensitivity to eye drop or ointment components, herpetic keratitis with steroids, high eye pressure with steroids.;62
+Alphagan 0.1%;High eye pressure (glaucoma);Hypersensitivity to eye drop or ointment components, herpetic keratitis with steroids, high eye pressure with steroids.;71
+Trusopt 5 mL;High eye pressure (glaucoma);Hypersensitivity to eye drop or ointment components, herpetic keratitis with steroids, high eye pressure with steroids.;114
+Azopt 10 mL;High eye pressure (glaucoma);Hypersensitivity to eye drop or ointment components, herpetic keratitis with steroids, high eye pressure with steroids.;81
+Diamox 100 mg;High eye pressure (glaucoma);Hypersensitivity (including sulfonamides for thiazide diuretics), acute kidney impairment, low potassium or sodium, severe dehydration.;70
+Tobrex 0.5%;Eye infection;Hypersensitivity to eye drop or ointment components, herpetic keratitis with steroids, high eye pressure with steroids.;113
+Ciloxan 0.1%;Eye infection;Hypersensitivity to eye drop or ointment components, herpetic keratitis with steroids, high eye pressure with steroids.;63
+Pred Forte 5 mL;Eye inflammation;Hypersensitivity to eye drop or ointment components, herpetic keratitis with steroids, high eye pressure with steroids.;74
+Restasis 10 mL;Dry eye;Hypersensitivity to eye drop or ointment components, herpetic keratitis with steroids, high eye pressure with steroids.;51
+Accutane 10 mg;Severe acne;Hypersensitivity to the active ingredient or any excipients.;52
+Retin-A 0.5%;Acne;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;99
+Differin 0.1%;Acne;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;72
+PanOxyl 15 g;Acne;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;50
+Finacea 30 g;Acne and rosacea;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;84
+Soolantra 1%;Rosacea;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;72
+Nix 0.5%;Lice and scabies;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;58
+Dovonex 0.1%;Psoriasis;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;74
+Tazorac 15 g;Psoriasis and acne;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;59
+Protopic 30 g;Dermatitis;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;43
+Elidel 1%;Dermatitis;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;66
+Temovate 0.5%;Severe dermatitis;Hypersensitivity to components, application to open wounds or mucous membranes (per product), untreated skin infection.;102
+Ditropan 5 mg;Overactive bladder;Hypersensitivity, kidney or liver impairment, pregnancy, urinary obstruction or narrow-angle glaucoma with anticholinergics.;111
+Detrol 8 mg;Overactive bladder;Hypersensitivity, kidney or liver impairment, pregnancy, urinary obstruction or narrow-angle glaucoma with anticholinergics.;106
+Vesicare 10 mg;Overactive bladder;Hypersensitivity, kidney or liver impairment, pregnancy, urinary obstruction or narrow-angle glaucoma with anticholinergics.;96
+Myrbetriq 2 mg;Overactive bladder;Hypersensitivity, kidney or liver impairment, pregnancy, urinary obstruction or narrow-angle glaucoma with anticholinergics.;97
+Zyloprim 200 mg;Gout;Hypersensitivity to the active ingredient or any excipients.;48
+Uloric 500 mg;Gout;Hypersensitivity to the active ingredient or any excipients.;80
+Colcrys 10 mg;Gout;Hypersensitivity to the active ingredient or any excipients.;53
+Epogen 20 mg;Anemia;Hypersensitivity to the active ingredient or any excipients.;64
+Neupogen 50 mg;Leukopenia;Hypersensitivity to the active ingredient or any excipients.;81
+DDAVP 100 mg;Coagulation disorder and nocturia;Hypersensitivity to the active ingredient or any excipients.;35
+Lysteda 200 mg;Heavy bleeding;Hypersensitivity to the active ingredient or any excipients.;44
+Feosol 1000 mg;Iron deficiency anemia;Hypersensitivity, vitamin A or D overdose, hypercalcemia, chronic kidney disease.;78
+Cholecalciferol 1000 IU;Vitamin D deficiency;Hypersensitivity, vitamin A or D overdose, hypercalcemia, chronic kidney disease.;87
+Caltrate 2000 IU;Calcium deficiency;Hypersensitivity, vitamin A or D overdose, hypercalcemia, chronic kidney disease.;68
+Diprivan 20 mg;General anesthesia;Anesthetic or preservative hypersensitivity, severe respiratory or heart impairment, increased intracranial pressure, acute metabolic disorder.;149
+Ketalar 50 mg;Anesthesia;Anesthetic or preservative hypersensitivity, severe respiratory or heart impairment, increased intracranial pressure, acute metabolic disorder.;98
+Xylocaine 100 mg;Local anesthesia;Anesthetic or preservative hypersensitivity, severe respiratory or heart impairment, increased intracranial pressure, acute metabolic disorder.;120
+Marcaine 200 mg;Local anesthesia;Anesthetic or preservative hypersensitivity, severe respiratory or heart impairment, increased intracranial pressure, acute metabolic disorder.;120
+Zemuron 10 mg;Muscle relaxation during anesthesia;Anesthetic or preservative hypersensitivity, severe respiratory or heart impairment, increased intracranial pressure, acute metabolic disorder.;142
+Narcan 20 mg;Reversal of opioid effects;Anesthetic or preservative hypersensitivity, severe respiratory or heart impairment, increased intracranial pressure, acute metabolic disorder.;125
+Romazicon 50 mg;Reversal of benzodiazepine effects;Anesthetic or preservative hypersensitivity, severe respiratory or heart impairment, increased intracranial pressure, acute metabolic disorder.;126
+Phytonadione 2000 IU;Vitamin K deficiency and bleeding;Hypersensitivity, vitamin A or D overdose, hypercalcemia, chronic kidney disease.;28
+Cyanocobalamin 500 mg;Pernicious anemia;Hypersensitivity, vitamin A or D overdose, hypercalcemia, chronic kidney disease.;62
+Panadol 250 mg;Analgesic and antipyretic;Hypersensitivity to the active ingredient or any excipients.;24
+Tylenol 650 mg;Analgesic and antipyretic;Hypersensitivity to the active ingredient or any excipients.;64
+Calpol 500 mg;Antipyretic for children;Hypersensitivity to the active ingredient or any excipients.;64
+Tempra 1000 mg;Antipyretic for children;Hypersensitivity to the active ingredient or any excipients.;78
+Febrectal 250 mg;Analgesic and antipyretic;Hypersensitivity to the active ingredient or any excipients.;85
+Advil 500 mg;Analgesic and anti-inflammatory;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;25
+Nurofen 600 mg;Analgesic and anti-inflammatory;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;52
+Brufen 800 mg;Analgesic and anti-inflammatory;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;69
+Motrin 200 mg;Analgesic and anti-inflammatory;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;22
+Voltaren 400 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;22
+Cataflam 500 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;42
+Naprosyn 600 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;37
+Aleve 800 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;22
+Aspirin 200 mg;Analgesic and anticoagulant;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;45
+Cardioprin 81 mg;Anticoagulant and cardiac prophylaxis;Hypersensitivity, active bleeding or high bleeding risk, active peptic ulcer, coagulation disorder.;80
+Celebrex 500 mg;Selective anti-inflammatory;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;59
+Mobic 600 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;19
+Indocin 800 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;27
+Ponstan 200 mg;Analgesic and anti-inflammatory;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;58
+Feldene 400 mg;Anti-inflammatory and analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;80
+Toradol 500 mg;Short-term analgesic;Aspirin or NSAID hypersensitivity, active peptic ulcer or bleeding, severe kidney or heart impairment, third-trimester pregnancy.;44
+Tramal 400 mg;Moderate to severe pain;Hypersensitivity, severe respiratory depression, untreated opioid addiction, acute head injury, MAO inhibitor use within 14 days.;92
+Ultram 50 mg;Moderate to severe pain;Hypersensitivity, severe respiratory depression, untreated opioid addiction, acute head injury, MAO inhibitor use within 14 days.;112
+Contramal 100 mg;Moderate to severe pain;Hypersensitivity, severe respiratory depression, untreated opioid addiction, acute head injury, MAO inhibitor use within 14 days.;62
+Morphine 200 mg;Severe pain relief;Hypersensitivity, severe respiratory depression, untreated opioid addiction, acute head injury, MAO inhibitor use within 14 days.;107
+Ciproxin 200 mg;Urinary and respiratory infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;45
+Cipro 400 mg;Bacterial infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;60
+Tavanic 500 mg;Respiratory and urinary infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;51
+Levaquin 750 mg;Bacterial infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;108
+Avelox 200 mg;Respiratory infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;104
+Noroxin 400 mg;Urinary infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;90
+Zithromax 500 mg;Respiratory and skin infection;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;101
+Azithral 600 mg;Bacterial infection;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;106
+Biaxin 250 mg;Bacterial infection and H. pylori ulcer;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;88
+Klacid 500 mg;Respiratory infection;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;69
+Erythrocin 600 mg;Bacterial infection;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;58
+Vibramycin 100 mg;Bacterial infection and acne;Tetracycline hypersensitivity, pregnancy, breastfeeding, children under 8 years, severe kidney impairment.;91
+Doxy 250 mg;Bacterial infection;Tetracycline hypersensitivity, pregnancy, breastfeeding, children under 8 years, severe kidney impairment.;27
+Minocin 500 mg;Bacterial infection;Tetracycline hypersensitivity, pregnancy, breastfeeding, children under 8 years, severe kidney impairment.;44
+Tetracycline 100 mg;Bacterial infection;Tetracycline hypersensitivity, pregnancy, breastfeeding, children under 8 years, severe kidney impairment.;92
+Gentamicin 500 mg;Bacterial infection;Aminoglycoside hypersensitivity, severe kidney impairment, myasthenia gravis, prior ototoxicity.;101
+Amikacin 80 mg;Severe bacterial infection;Aminoglycoside hypersensitivity, severe kidney impairment, myasthenia gravis, prior ototoxicity.;85
+Vancocin 100 mg;Resistant bacterial infection;Hypersensitivity to the active ingredient or any excipients.;68
+Merrem 200 mg;Severe bacterial infection;Hypersensitivity to the active ingredient or any excipients.;77
+Primaxin 500 mg;Severe bacterial infection;Hypersensitivity to the active ingredient or any excipients.;21
+Invanz 10 mg;Bacterial infection;Hypersensitivity to the active ingredient or any excipients.;21
+Flagyl 20 mg;Parasitic and anaerobic bacterial infection;Hypersensitivity to the active ingredient or any excipients.;68
+Metronidazol 50 mg;Anaerobic infection;Hypersensitivity to the active ingredient or any excipients.;33
+Macrodantin 100 mg;Urinary infection;Hypersensitivity to the active ingredient or any excipients.;37
+Rifadin 10 mg;Pulmonary tuberculosis;Hypersensitivity to the active ingredient or any excipients.;22
+INH 20 mg;Pulmonary tuberculosis;Hypersensitivity to the active ingredient or any excipients.;34
+Myambutol 50 mg;Pulmonary tuberculosis;Hypersensitivity to the active ingredient or any excipients.;65
+Dalacin 100 mg;Bacterial infection;Hypersensitivity to the active ingredient or any excipients.;75
+Cleocin 200 mg;Bacterial infection;Hypersensitivity to the active ingredient or any excipients.;22
+Zyvox 500 mg;Resistant bacterial infection;Hypersensitivity to the active ingredient or any excipients.;21
+Cubicin 10 mg;Resistant bacterial infection;Hypersensitivity to the active ingredient or any excipients.;22
+Monuril 20 mg;Uncomplicated urinary infection;Hypersensitivity to the active ingredient or any excipients.;63
+Tinidazole 50 mg;Parasitic infection;Hypersensitivity to the active ingredient or any excipients.;84
+Norflox 750 mg;Urinary infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;85
+Sparfloxacin 400 mg;Bacterial infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;109
+Gatifloxacin 500 mg;Bacterial infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;92
+Gemifloxacin 750 mg;Bacterial infection;Fluoroquinolone hypersensitivity, cardiac arrhythmia or QT prolongation, uncorrected hypokalemia, pregnancy and breastfeeding (as assessed).;89
+Telithromycin 250 mg;Respiratory infection;Macrolide hypersensitivity, QT prolongation or arrhythmia, use of QT-prolonging drugs, severe liver impairment.;102
+Fidaxomicin 20 mg;Clostridioides difficile infection;Hypersensitivity to the active ingredient or any excipients.;32
+Zovirax 800 mg;Herpes infection;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;178
+Acyclovir 200 mg;Herpes infection;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;153
+Valtrex 400 mg;Herpes infection;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;165
+Famvir 800 mg;Herpes infection;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;176
+Tamiflu 200 mg;Influenza;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;145
+Relenza 400 mg;Influenza;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;144
+Veklury 800 mg;COVID-19;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;177
+Paxlovid 200 mg;COVID-19;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;192
+Kaletra 400 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;131
+Sustiva 800 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;174
+Viread 200 mg;HIV / hepatitis B;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;166
+Truvada 400 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;150
+Viramune 800 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;192
+Retrovir 200 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;144
+Epivir 400 mg;HIV / hepatitis B;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;186
+Ziagen 800 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;169
+Prezista 200 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;133
+Reyataz 400 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;159
+Isentress 800 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;173
+Tivicay 200 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;152
+Biktarvy 400 mg;HIV;Hypersensitivity, severe kidney or liver impairment depending on the drug, significant drug interactions, pregnancy (assess per drug).;127
+Amoxil 500 mg;Systemic bacterial infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;86
+Augmentin 875 mg;Resistant bacterial infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;54
+Amoxiclav 1 g;Respiratory and urinary infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;50
+Trimox 250 mg;Bacterial infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;41
+Ampicillin 500 mg;Bacterial infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;74
+Pen-Vee K 875 mg;Bacterial infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;59
+Keflex 2 g;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;92
+Cephalexin 250 mg;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;90
+Ancef 500 mg;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;102
+Rocephin 1 g;Severe bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;99
+Claforan 2 g;Severe bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;81
+Fortum 250 mg;Bacterial infection including Pseudomonas;Cephalosporin hypersensitivity, caution with penicillin allergy.;52
+Maxipime 500 mg;Severe bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;101
+Cefixime 1 g;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;85
+Cefpodoxime 2 g;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;64
+Cefuroxime 250 mg;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;112
+Cefdinir 500 mg;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;79
+Ceftibuten 1 g;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;98
+Amoxil 1 g;Systemic bacterial infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;89
+Augmentin 250 mg;Resistant bacterial infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;57
+Amoxiclav 500 mg;Respiratory and urinary infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;53
+Trimox 875 mg;Bacterial infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;44
+Ampicillin 1 g;Bacterial infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;77
+Pen-Vee K 250 mg;Bacterial infection;Penicillin hypersensitivity, cephalosporin allergy should be approached with caution.;62
+Keflex 500 mg;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;95
+Cephalexin 1 g;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;93
+Ancef 2 g;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;105
+Rocephin 250 mg;Severe bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;102
+Claforan 500 mg;Severe bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;84
+Fortum 1 g;Bacterial infection including Pseudomonas;Cephalosporin hypersensitivity, caution with penicillin allergy.;55
+Maxipime 2 g;Severe bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;104
+Cefixime 250 mg;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;88
+Cefpodoxime 500 mg;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;67
+Cefuroxime 1 g;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;115
+Cefdinir 2 g;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;82
+Ceftibuten 250 mg;Bacterial infection;Cephalosporin hypersensitivity, caution with penicillin allergy.;101

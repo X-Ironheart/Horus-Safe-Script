@@ -38,6 +38,7 @@ public class MedicalLogic {
     public static class PrescriptionResult {
         public final String disease;
         public final String chronicConditions;
+        public final String safetyConditions;
         public final List<DrugCheck> safeDrugs = new ArrayList<>();
         public final List<DrugCheck> blockedDrugs = new ArrayList<>();
         public int matchedCount = 0;
@@ -45,6 +46,7 @@ public class MedicalLogic {
         public PrescriptionResult(String disease, String chronicConditions) {
             this.disease = disease == null ? "" : disease.trim();
             this.chronicConditions = chronicConditions == null ? "" : chronicConditions.trim();
+            this.safetyConditions = safetyConditions(this.disease, this.chronicConditions);
         }
 
         public boolean hasMatches() {
@@ -159,6 +161,27 @@ public class MedicalLogic {
             {"ulcer", "anticoagulant", "Anticoagulant drugs increase the risk of bleeding with ulcers"},
             {"pregnancy", "anti inflammatory", "Anti-inflammatory (NSAID) drugs are unsafe in late pregnancy"}
     };
+
+    // Spelling-safe choices shown by the autocomplete fields.
+    private static final String[] DISEASE_SUGGESTIONS = {
+            "Headache", "Migraine", "Muscle pain", "Toothache", "Fever",
+            "Cold / flu", "Sore throat", "Inflammation / arthritis",
+            "Clot prevention", "High blood pressure", "Child fever"
+    };
+
+    private static final String[] CONDITION_SUGGESTIONS = {
+            "None", "Hypertension", "Heart disease", "Kidney disease", "Liver disease",
+            "Peptic ulcer", "Asthma", "Diabetes", "Pregnancy", "Bleeding disorder",
+            "Glaucoma", "Thyroid disorder", "Epilepsy", "Gout", "Anemia", "Prostate disease"
+    };
+
+    public static String[] suggestedDiseases() {
+        return DISEASE_SUGGESTIONS.clone();
+    }
+
+    public static String[] suggestedConditions() {
+        return CONDITION_SUGGESTIONS.clone();
+    }
 
     // دوال المريض
 
@@ -301,6 +324,53 @@ public class MedicalLogic {
         );
     }
 
+    /**
+     * Chronic conditions plus any active disease that is itself a known
+     * long-term risk (for example high blood pressure or a peptic ulcer).
+     * Simple symptoms such as headache are not added, so a side-effect keyword
+     * in the drug data never blocks a valid treatment by mistake.
+     */
+    public static String safetyConditions(String disease, String chronicConditions) {
+        List<String> combined = new ArrayList<>();
+        addConditions(combined, chronicConditions);
+        for (String active : splitConditions(disease)) {
+            if (matchesKnownConditionFamily(active)) {
+                addCondition(combined, active);
+            }
+        }
+        return String.join(", ", combined);
+    }
+
+    private static void addConditions(List<String> target, String text) {
+        for (String condition : splitConditions(text)) {
+            addCondition(target, condition);
+        }
+    }
+
+    private static void addCondition(List<String> target, String condition) {
+        if (condition == null || condition.isBlank()) {
+            return;
+        }
+        for (String existing : target) {
+            if (existing.equalsIgnoreCase(condition.trim())) {
+                return;
+            }
+        }
+        target.add(condition.trim());
+    }
+
+    private static boolean matchesKnownConditionFamily(String text) {
+        if (text == null || text.isBlank()) {
+            return false;
+        }
+        for (String[] group : CONDITION_GROUPS) {
+            if (groupMatches(group, text)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     // فلترة الأدوية
 
     public static PrescriptionResult analyze(String disease, String chronicConditions) {
@@ -310,13 +380,25 @@ public class MedicalLogic {
             return result;
         }
 
+        String[] activeDiseases = splitConditions(disease);
+        if (activeDiseases.length == 0) {
+            return result;
+        }
+
         for (int i = 0; i < Hospitaldata.drugs_count; i++) {
-            if (!isTargetDiseaseMatch(i, disease)) {
+            boolean matches = false;
+            for (String activeDisease : activeDiseases) {
+                if (isTargetDiseaseMatch(i, activeDisease)) {
+                    matches = true;
+                    break;
+                }
+            }
+            if (!matches) {
                 continue;
             }
             result.matchedCount++;
 
-            String warning = getConflictReason(i, chronicConditions);
+            String warning = getConflictReason(i, result.safetyConditions);
             DrugCheck check = new DrugCheck(
                     i,
                     Hospitaldata.drug_name[i],

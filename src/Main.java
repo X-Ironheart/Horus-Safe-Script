@@ -100,12 +100,13 @@ public class Main {
 
         System.out.println();
         System.out.println("Welcome back, " + name + "!");
-        System.out.println("Last visit   : " + previousDisease
-                + " | Chronic: " + displayConditions(previousChronic)
-                + " | Drug: " + previousDrug);
         System.out.println("Age / Gender : " + age + " / " + gender);
+        System.out.println("Last disease : " + shorten(previousDisease, 70));
+        System.out.println("Last chronic : " + shorten(displayConditions(previousChronic), 70));
+        System.out.println("Last drug    : " + shorten(previousDrug, 70));
+        System.out.printf(Locale.ROOT, "Last bill    : %.2f%n", MedicalLogic.getPatientBill(index));
 
-        String disease = readRequired("Active disease / symptom today: ");
+        String disease = readDisease("Active disease / symptom today (e.g. Headache, Fever): ");
 
         String chronic;
         if (MedicalLogic.isNoCondition(previousChronic)) {
@@ -121,7 +122,7 @@ public class Main {
     private static void collectAndConsult(String name) {
         int age = readInt("Age: ", 1, 120);
         String gender = readGender();
-        String disease = readRequired("Active disease / symptom: ");
+        String disease = readDisease("Active disease / symptom (e.g. Headache, Fever): ");
         String chronic = readChronicConditions("");
         runConsultation(name, age, gender, disease, chronic);
     }
@@ -340,6 +341,21 @@ public class Main {
         }
     }
 
+    private static String readDisease(String prompt) {
+        while (true) {
+            String value = readRequired(prompt);
+            if (value.length() > 60 || value.contains(";")) {
+                System.out.println("This looks like a drug row, not a disease. Enter the disease only.");
+                continue;
+            }
+            if (MedicalLogic.findDrug(value) != -1) {
+                System.out.println("This is a drug name, not a disease. Enter the disease only.");
+                continue;
+            }
+            return value;
+        }
+    }
+
     private static int readInt(String prompt, int min, int max) {
         while (true) {
             String value = readLine(prompt);
@@ -372,30 +388,37 @@ public class Main {
 
     private static String readGender() {
         while (true) {
-            String value = readLine("Gender [1] Male [2] Female [3] Other: ");
+            String value = readLine("Gender [1] Male [2] Female: ");
             if (value.equals("1") || value.equalsIgnoreCase("male")) {
                 return "Male";
             }
             if (value.equals("2") || value.equalsIgnoreCase("female")) {
                 return "Female";
             }
-            if (value.equals("3") || value.equalsIgnoreCase("other")) {
-                return "Other";
-            }
-            System.out.println("Please choose 1, 2, or 3.");
+            System.out.println("Please choose 1 or 2.");
         }
     }
 
     private static String readChronicConditions(String previous) {
         String prompt = MedicalLogic.isNoCondition(previous)
-                ? "Chronic conditions (comma separated, or 'None'): "
-                : "New chronic conditions (comma separated, or 'None'): ";
+                ? "Chronic conditions (e.g. Hypertension, Diabetes) or 'None': "
+                : "New chronic conditions (e.g. Hypertension, Diabetes) or 'None': ";
         String value = readLine(prompt);
         return MedicalLogic.isNoCondition(value) ? "None" : value;
     }
 
     private static String displayConditions(String conditions) {
         return MedicalLogic.isNoCondition(conditions) ? "None" : conditions;
+    }
+
+    private static String shorten(String text, int max) {
+        if (text == null) {
+            return "";
+        }
+        if (text.length() <= max) {
+            return text;
+        }
+        return text.substring(0, max - 3) + "...";
     }
 
     private static boolean isYes(String answer) {
