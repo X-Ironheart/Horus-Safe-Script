@@ -5,12 +5,11 @@ import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.Scanner;
 
+// this is the main declaration of the Hospitaldata class, which contains static methods and variables for managing drug and patient data in a hospital setting.
 public class Hospitaldata {
 
 public static final String DRUGS_FILE = "../drugs_db.csv";
-// ده اسم الملف البضان بتاع الداتا بتاع ام الدوا 
 public static final String PATIENTS_FILE = "../patients_log.csv";
-// ده اسم الملف البضان بتاع الداتا بتاع ام المرضى  
 
 public static int drugs_count = 0;
 public static int dmax = 0; 
@@ -65,7 +64,6 @@ public static void load_drugs_file() {
                 }
             }
         }
-        // read from fileScanner انا طلع عين امي علشان افهم في ايرور ليه .Try , catch..-_-
     } catch (FileNotFoundException e) {
         System.out.println("ُError loading drug file [file not found]: " + DRUGS_FILE);
     }
@@ -84,7 +82,6 @@ public static void save_drugs_file(){
     }
 }
 
-//ده هيبقا زي الميثود اللي فوق بس بكرا بقا ولا حاجه <<
 public static void load_patientlogs_file() {
     patients_count = 0;
     pmax = 0;
@@ -126,7 +123,6 @@ public static void load_patientlogs_file() {
                 }
             }
         }
-// read from fileScanner انا طلع عين امي علشان افهم في ايرور ليه ...-_-
     } catch (FileNotFoundException e) {
         System.out.println("ُError loading patient logs file [file not found]: " + PATIENTS_FILE);
     }
